@@ -1,0 +1,143 @@
+:root {
+  --mc-green: #4caf50;
+  --mc-dark-green: #2e7d32;
+  --mc-light-green: #8bc34a;
+  --mc-orange: #ff9800;
+}
+
+body {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-fondo {
+  background-image: url("imagenDeEncabesadp.png");
+  background-size: cover;
+  background-position: no-repeat;
+  background-repeat: no-repeat;
+}
+
+.dropdown-menu a:hover {
+  color: rgb(23, 211, 29); /* Color de fondo por defecto */
+  transition: .3s ease all; /* Opcional: para una transición suave */
+  
+}
+
+
+.footer {
+  background: linear-gradient(135deg, var(--mc-dark-green), var(--mc-green));
+  color: white;
+  padding: 3rem 0 1.5rem;
+  margin-top: auto;
+}
+
+.footer-bg {
+  background-image: url("fondoDelFinal.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.footer h5 {
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.footer h5::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40px;
+  height: 3px;
+  background-color: var(--mc-orange);
+  border-radius: 2px;
+}
+
+.footer-links {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.7rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a:hover {
+  color: rgb(0, 0, 0);
+  transform: translateX(5px);
+}
+
+.footer-links a i {
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  margin-right: 12px;
+  transition: all 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: var(--mc-orange);
+  transform: translateY(-3px);
+}
+
+.copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+}
+
+.btn-discord {
+  background-color: #5865f2;
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.btn-discord:hover {
+  background-color: #4752c4;
+  color: white;
+}
+
+.mc-badge {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
