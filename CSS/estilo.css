@@ -12,6 +12,17 @@ body {
   flex-direction: column;
 }
 
+
+@font-face {
+  font-family: 'FuenteMinecraft';
+  src: url('/Fuentes/minecraft_font.ttf') format('woff2');
+}
+
+a {
+  font-family: 'FuenteMinecraft', sans-serif;
+  
+}
+
 .main-content {
   flex: 1;
   display: flex;
@@ -20,18 +31,31 @@ body {
 }
 
 .nav-fondo {
-  background-image: url("imagenDeEncabesadp.png");
+  background-image: url("/Imagenes/imagenDeEncabesadp.png");
   background-size: cover;
   background-position: no-repeat;
   background-repeat: no-repeat;
 }
 
 .dropdown-menu a:hover {
-  color: rgb(23, 211, 29); /* Color de fondo por defecto */
-  transition: .3s ease all; /* Opcional: para una transición suave */
-  
+  color: rgb(23, 211, 29);
+  transition: 0.3s ease all;
 }
 
+.construccion {
+  color: #70e000;
+  margin-top: auto;
+}
+
+.construccion a{
+  color: #70e000;
+  margin-top: auto;
+}
+
+.construccion a:hover {
+  color: rgb(0, 0, 0);
+  transform: translateX(5px);
+}
 
 .footer {
   background: linear-gradient(135deg, var(--mc-dark-green), var(--mc-green));
@@ -41,7 +65,7 @@ body {
 }
 
 .footer-bg {
-  background-image: url("fondoDelFinal.png");
+  background-image: url("/Imagenes/fondoDelFinal.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -141,3 +165,6 @@ body {
   font-size: 0.8rem;
   margin-top: 0.5rem;
 }
+
+
+

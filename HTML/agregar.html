@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agregar Construcción</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="/CSS/estilo.css" />
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main class="container my-5">
+      <h2 class="text-center mb-4">Agregar Nueva Construcción</h2>
+      <form id="form-construccion" class="card p-4 shadow-sm">
+        <div class="mb-3">
+          <label for="titulo" class="form-label">Título</label>
+          <input type="text" class="form-control" id="titulo" required />
+        </div>
+        <div class="mb-3">
+          <label for="dificultad" class="form-label">Dificultad</label>
+          <select id="dificultad" class="form-select" required>
+            <option value="Fácil">Fácil</option>
+            <option value="Media">Media</option>
+            <option value="Difícil">Difícil</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="bloques" class="form-label">Cantidad de bloques</label>
+          <input
+            type="number"
+            class="form-control"
+            id="bloques"
+            min="1"
+            step="1"
+            required
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="imagen" class="form-label"
+            >Imagen de la construcción</label
+          >
+          <input
+            type="file"
+            class="form-control"
+            id="imagen"
+            accept="image/*"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="videoUrl" class="form-label"
+            >Video de YouTube (opcional)</label
+          >
+          <input
+            type="url"
+            id="videoUrl"
+            class="form-control"
+            placeholder="https://www.youtube.com/watch?v=XXXXX"
+          />
+        </div>
+
+        <button type="submit" class="btn btn-success">
+          <i class="bi bi-save me-1"></i> Guardar Construcción
+        </button>
+      </form>
+    </main>
+
+    <div id="footer"></div>
+    <script src="/JS/app.js"></script>
+    <script src="/JS/headerYFooter.js"></script>
+    <script src="/JS/detallejava.js"></script>
+  </body>
+</html>
